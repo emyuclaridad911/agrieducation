@@ -1,0 +1,233 @@
+#navbar {
+	background-color: #001a00;
+}
+
+#navbar a {
+	color: #ffffff !important;
+}
+
+
+/*--- HOME ---*/
+
+/*--- INTRODUCTION ---*/
+#home {
+	background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/banner.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+
+	height: 70vh;
+
+	color: white;
+}
+
+#home #introduction {
+  font-family: "Montserrat";
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+/*--- FEATURED ---*/
+
+.card {
+  width: 300px;
+  height: 400px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  padding: 10px;
+  background: transparent;
+  backdrop-filter: blur(4px);
+}
+
+.card h5 {
+  font-family: Montserrat;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.card p {
+  font-family: Montserrat;
+  color: white;
+  font-size: 13px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 25px;
+}
+
+#featured h1 {
+  text-align: center;
+  font-family: Montserrat;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: white;
+}
+
+#featured #learn-button {
+  background-color: #2e7d32;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 600;
+}
+
+#featured #learn-button:hover {
+  background-color: #1b5e20;
+  color: #fff;
+}
+
+/*--- CATEGORIES ---*/
+
+#categories {
+  background-color: #ffffff;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  font-family: 'Lato', sans-serif;
+}
+
+#categories h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 2.8rem;
+  color: #2e7d32;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+#categories .col-md-4 {
+  background-color: #f9f9f9;
+  padding: 30px 20px;
+  min-height: 250px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+}
+
+#categories h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #2e7d32;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#categories .btn {
+  font-family: 'Lato', sans-serif;
+  font-weight: 500;
+  color: #2e7d32;
+  border-radius: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+  transition: all 0.2s ease-in-out;
+}
+
+#categories .btn:hover {
+  background-color: #2e7d32;
+  color: #ffffff;
+}
+
+
+/*--- ABOUT ---*/
+
+#about {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+#about h1 {
+  font-family: 'Montserrat';
+  font-weight: 700;
+  font-size: 2.8rem;
+  color: #ffffff;
+}
+
+#about #mission h2 {
+  font-family: 'Montserrat';
+  font-weight: 600;
+  font-size: 1.8rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+#about h2 {
+  font-family: 'Montserrat';
+  font-weight: 600;
+  font-size: 1.8rem;
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+
+#about p {
+  font-family: 'Lato';
+  font-size: 2rem;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+#mission {
+  background-color: rgba(46, 125, 50, 0.05);
+  padding: 30px;
+  border-radius: 12px;
+  min-height: 300px;
+}
+
+#contact {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  min-height: 300px;
+}
+
+#contact .form-control {
+  border-radius: 8px;
+}
+
+#contact #submit-button {
+  background-color: #2e7d32;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 600;
+}
+
+#contact #submit-button:hover {
+  background-color: #1b5e20;
+  color: #fff;
+}
+
+/*--- FOOTSLOGAN ---*/
+
+#footslogan {
+  background-color: #2e7d32;
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 50px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  font-family: 'Montserrat', sans-serif;
+}
+
+#footslogan h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+#footslogan p {
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
